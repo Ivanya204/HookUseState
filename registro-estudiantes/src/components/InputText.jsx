@@ -1,11 +1,9 @@
 import React from "react";
 
-const InputText  =({texto, type, value, onChange})=>{
+const InputText=({type, value, onChange, placeHolder})=>{
     return(
-     <>
-        <label htmlFor="">{texto}</label>
-        <input type={type} value={value} onChange={onChange}/>
-        </>  
+        <input type={type} value={value} onChange={onChange} placeholder = {placeHolder}/>
     )
 }
+
 export default InputText

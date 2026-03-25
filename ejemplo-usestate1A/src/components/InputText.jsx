@@ -1,4 +1,4 @@
-import ReacT from "react";
+import React from "react";
 
 const InputText=({texto, type, value, onChange})=>{
     return(

@@ -54,7 +54,7 @@ function App() {
 
     <Boton texto="Dividir" onClick={dividir}/>
 
-    <Boton texto="Dividir" onClick={multiplicar}/>
+    <Boton texto="Multiplicar" onClick={multiplicar}/>
     <p>Resultado: {resultado}</p>
 
     <h1>TODO: Listado de tareas</h1>
